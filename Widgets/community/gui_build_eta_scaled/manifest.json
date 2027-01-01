@@ -1,0 +1,10 @@
+{
+	"id": "gui_build_eta_scaled",
+	"version": "1.0.0",
+	"display_name": "BuildETA (constant size)",
+	"author": "Greg Weaver",
+	"discord_link": "",
+	"github_link": "",
+	"description": "Shows the estimated time left above units under construction, in a label that stays the same size on screen at every zoom. The size is set in Settings > Custom.",
+	"last_updated": "2027-01-01T00:00:00.000Z"
+}
